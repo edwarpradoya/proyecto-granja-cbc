@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - Granja Orgánica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>🌱 Crear Nueva Cuenta</h2>
+    <form id="registerForm">
+      <input type="text" id="fullName" name="fullName" placeholder="Nombre completo" required>
+      <input type="email" id="email" name="email" placeholder="Correo electrónico" required>
+      <input type="password" id="password" name="password" placeholder="Contraseña" required minlength="6">
+      <button type="submit">Crear Cuenta</button>
+    </form>
+    <p class="note">
+      ¿Ya tienes una cuenta? <a href="login.html">Inicia sesión aquí</a>
+    </p>
+  </div>
+  <script src="register.js"></script>
+</body>
+</html>

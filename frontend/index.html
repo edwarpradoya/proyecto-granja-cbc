@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de la Granja - Granja Orgánica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🐓 Granja Orgánica</h1>
+    <nav>
+      <a href="index.html">Productos</a>
+      <a href="login.html" id="logoutLink">Cerrar Sesión</a>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="catalogo-title">
+      <h2 id="catalogo-title">Catálogo de Productos</h2>
+      <div id="catalogo" class="grid" aria-live="polite"></div>
+    </section>
+
+    <aside id="carrito-panel" aria-labelledby="carrito-title">
+      <h3 id="carrito-title">🛒 Mi Solicitud</h3>
+      <div id="carrito">
+        <p id="carrito-vacio">Aún no has agregado productos.</p>
+      </div>
+      <h4>Datos de Contacto</h4>
+      <form id="formSolicitud" aria-label="Formulario de solicitud">
+        <input type="text" id="contact_name" name="contact_name" placeholder="Nombre completo" required>
+        <input type="tel" id="contact_phone" name="contact_phone" placeholder="Teléfono" required>
+        <input type="email" id="contact_email" name="contact_email" placeholder="Correo electrónico" required>
+        <button type="submit">Enviar Solicitud</button>
+      </form>
+    </aside>
+  </main>
+
+  <section id="adminPanel" style="display:none; padding:20px;" aria-labelledby="admin-title">
+    <h2 id="admin-title">⚙️ Administración de Productos</h2>
+    <form id="formProducto" aria-label="Formulario para agregar producto">
+      <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+      <input type="text" id="descripcion" name="descripcion" placeholder="Descripción">
+      <input type="number" id="precio" name="precio" placeholder="Precio" step="0.01" min="0" required>
+      <input type="number" id="stock" name="stock" placeholder="Stock" min="0" required>
+      <button type="submit">Agregar Producto</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Granja Orgánica | Contacto: info@granja.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
